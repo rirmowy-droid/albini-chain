@@ -117,3 +117,28 @@ juce_add_binary_data(AlbiniIRData SOURCES ${ALBINI_IR_FILES})
 set_target_properties(AlbiniIRData PROPERTIES POSITION_INDEPENDENT_CODE TRUE)
 target_link_libraries(StonogaAlbini PRIVATE AlbiniIRData)
 target_compile_definitions(StonogaAlbini PRIVATE ALBINI_HAS_BUNDLED_IR=1)
+
+# ---------------------------------------------------------------------------
+# 3) Fundament - basowy tor wzmacniaczy (metal, rock): DI + czysty + brudny wzmacniacz
+# ---------------------------------------------------------------------------
+juce_add_plugin(Fundament
+    COMPANY_NAME                "Custom"
+    IS_SYNTH                    FALSE
+    NEEDS_MIDI_INPUT            FALSE
+    NEEDS_MIDI_OUTPUT           FALSE
+    IS_MIDI_EFFECT              FALSE
+    EDITOR_WANTS_KEYBOARD_FOCUS FALSE
+    COPY_PLUGIN_AFTER_BUILD     FALSE
+    PLUGIN_MANUFACTURER_CODE    Cust
+    PLUGIN_CODE                 Fdmt
+    FORMATS                     VST3 Standalone
+    VST3_CATEGORIES             Fx Distortion
+    PRODUCT_NAME                "Fundament"
+    BUNDLE_ID                   "com.custom.fundament")
+
+target_sources(Fundament
+    PRIVATE
+        Source/Fundament/FundamentProcessor.cpp
+        Source/Fundament/FundamentEditor.cpp)
+
+albini_configure(Fundament)

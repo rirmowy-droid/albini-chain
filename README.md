@@ -1,4 +1,4 @@
-# Albini Chain (VST3) + Stonoga x Albini
+# Albini Chain (VST3) + Stonoga x Albini + Fundament
 
 Surowy łańcuch nagraniowy w stylu Steve'a Albiniego, lata 90.:
 
@@ -9,9 +9,28 @@ Surowy łańcuch nagraniowy w stylu Steve'a Albiniego, lata 90.:
 Instalator wgrywa:
 - **Albini Chain** (VST3) – sam łańcuch nagraniowy,
 - **Stonoga x Albini** (VST3) – kostka Stonoga + cały łańcuch w jednej wtyczce,
-- **Stonoga x Albini (bez DAW)** – ta sama wtyczka jako aplikacja w menu Start (gitara przez interfejs audio).
+- **Stonoga x Albini (bez DAW)** – ta sama wtyczka jako aplikacja w menu Start (gitara przez interfejs audio),
+- **Fundament** (VST3) i **Fundament (bez DAW)** – basowy tor wzmacniaczy do metalu i rocka (opis niżej).
 
 W DAW zrób ponowne skanowanie wtyczek.
+
+## Fundament – bas (metal, rock)
+
+Strojony pod **E standard i drop D** (najniższa nuta ok. 37 Hz). Trzy równoległe tory, jak przy nagrywaniu basu na trzy ślady:
+
+**Wejście → low cut → kompresja → klekot → kaczka → fuzz → boost → [DI | czysty wzmacniacz + kolumna | brudny wzmacniacz + kolumna] → słyszalność → korektor → wyjście**
+
+- **Tor DI**: czysty dół poniżej **Podziału** (LR4, 40–400 Hz; „pełne” = bez podziału). Wyrównany w czasie z torami wzmacniaczy, więc nie robi dziury na podziale.
+- **Czysty wzmacniacz**: Lampa klasyczna, Lampa Bassman, Tranzystor jasny, Lampa Mesa. Drive, Bas, Środek, Góra. Opcja „tylko dół” (rozdział jak w Rick-O-Sound).
+- **Brudny wzmacniacz** (dostaje górę od Podziału): Kostka CMOS, Plexi Bass, Stack gitarowy. **Grunt** (ile dołu wchodzi w przester), **Attack** (ile góry), **Barwa**.
+- **Kolumny**: 8x10 zamknięta, 4x10, 1x15, 4x15 z rogiem, 4x12 gitarowa, 1x15 + 4x12, 4x15 + 4x12 albo własne pliki **IR A / IR B**.
+- **Kompresja** (szybka, w stylu dbx 160), **Klekot** (struny o progi, 2–4 kHz), **Kaczka** (ręczna albo sterowana dynamiką), **Fuzz** (w stylu Big Muffa, z czystym dołem), **Boost** (przesterowuje wejście lampy).
+- **Słyszalność**: z najniższych dźwięków robi harmoniczne w środku pasma, więc bas słychać na słuchawkach i laptopie przy grze do podkładu (np. Songsterr), a sam dół się nie zmienia.
+- Wszystko, co przesteruje, pracuje w 4x nadpróbkowaniu. Opóźnienie (122 próbki) jest zgłaszane do DAW.
+
+**Presety** (głośność wyrównana): Death / Opeth (Human 1991, Individual Thought Patterns, Blackwater Park, Sorceress, Nowoczesny split), Iron Maiden (Galop), Metallica (Kill 'Em All, Ride the Lightning, Pulling Teeth, Black Album, Trujillo, St. Anger), Def Leppard / hard rock 80. (Hysteria, Pyromania, Hair metal, Hard rock AC/DC), Rock (Motor, Sabbath, Rick-O-Sound, Klasyczny rock P-bas, Garażowy fuzz).
+
+Do grania z podkładem: wejdź basem w interfejs, uruchom **Fundament (bez DAW)**, w ustawieniach wybierz interfejs, a podkład puść z przeglądarki.
 
 ## Stonoga x Albini 2
 
