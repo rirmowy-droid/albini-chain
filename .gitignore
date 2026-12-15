@@ -3,3 +3,4 @@ JUCE/
 .vs/
 .vscode/
 *.user
+/JUCE
